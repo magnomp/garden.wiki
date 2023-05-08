@@ -1,2 +1,2 @@
 # Cursos
-* [MBA Arquitetura FullCycle](wiki/MBA-Arquitetura-FullCycle)
+* [MBA Arquitetura FullCycle](MBA-Arquitetura-FullCycle)
